@@ -25,6 +25,7 @@ cask "microsoft-outlook"
 cask "skim"
 cask "zoom"
 cask "microsoft-teams"
+cask "slack"
 
 # ------------------------------
 # Utilities
