@@ -74,6 +74,7 @@ brew "mongodb/brew/mongodb-database-tools"
 brew "awscli"
 brew "hashicorp/tap/terraform"
 cask "docker-desktop"
+cask "utm"
 cask "dbeaver-community"
 cask "mongodb-compass"
 
