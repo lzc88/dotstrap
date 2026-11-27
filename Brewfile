@@ -14,6 +14,7 @@ cask "telegram"
 cask "whatsapp"
 cask "discord"
 cask "steam"
+cask "league-of-legends"
 
 # ------------------------------
 # Productivity
