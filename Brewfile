@@ -27,6 +27,7 @@ cask "skim"
 cask "zoom"
 cask "microsoft-teams"
 cask "slack"
+cask "todoist-app"
 
 # ------------------------------
 # Utilities
