@@ -4,6 +4,7 @@
 
 tap "hashicorp/tap"
 tap "mongodb/brew"
+tap "terraform-linters/tap"
 
 # ------------------------------
 # Personal
@@ -56,8 +57,12 @@ brew "stow"
 # ------------------------------
 
 brew "git"
-cask "visual-studio-code"
 brew "neovim"
+brew "pre-commit"
+brew "gitleaks"
+brew "trivy"
+cask "terraform-linters/tap/tflint"
+cask "visual-studio-code"
 cask "claude"
 cask "claude-code"
 cask "codex"
